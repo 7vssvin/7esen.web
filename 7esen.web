@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALHussein Mohammed - Portfolio</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0f0f0f; /* أسود ملكي */
+            color: #d1d1d1;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #1a1a1a;
+            padding: 1rem 0;
+            text-align: center;
+            border-bottom: 1px solid #333;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: #888;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: #00d4ff; }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        /* الكرت التعريفي الرئيسي */
+        .hero {
+            text-align: center;
+            background: linear-gradient(145deg, #1a1a1a, #222);
+            border: 1px solid #333;
+            border-radius: 20px;
+            padding: 60px 20px;
+            margin-top: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.7);
+        }
+
+        .hero h1 {
+            color: #ffffff;
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        .info-tag {
+            display: inline-block;
+            background: rgba(0, 212, 255, 0.1);
+            color: #00d4ff;
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            margin: 5px;
+            border: 1px solid #00d4ff;
+        }
+
+        .index-number {
+            color: #777;
+            font-family: 'Courier New', Courier, monospace;
+            display: block;
+            margin-top: 10px;
+            font-size: 1.1rem;
+        }
+
+        section { padding: 40px 0; border-bottom: 1px solid #222; }
+
+        h2 { color: #fff; border-right: 4px solid #00d4ff; padding-right: 15px; margin-bottom: 20px; }
+
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills-list li {
+            background: #1a1a1a;
+            padding: 8px 18px;
+            border-radius: 8px;
+            border: 1px solid #333;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+        
+        .skills-list li:hover { border-color: #00d4ff; transform: translateY(-3px); }
+
+        .contact-btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 15px 35px;
+            background: #00d4ff;
+            color: #000;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: 0.3s;
+            box-shadow: 0 5px 15px rgba(0, 212, 255, 0.3);
+        }
+
+        .contact-btn:hover {
+            background: #fff;
+            box-shadow: 0 5px 20px rgba(255, 255, 255, 0.4);
+            transform: scale(1.05);
+        }
+
+        .email-text {
+            display: block;
+            margin-top: 15px;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 50px;
+            color: #444;
+            font-size: 0.8rem;
+            border-top: 1px solid #222;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="#home">الرئيسية</a>
+        <a href="#about">النبذة</a>
+        <a href="#skills">المهارات</a>
+        <a href="#contact">التواصل</a>
+    </nav>
+</header>
+
+<div class="container">
+    
+    <section id="home" class="hero">
+        <h1>ALHussein Mohammed</h1>
+        <div class="info-tag">Major: Tcom</div>
+        <span class="index-number">ID: 202222012</span>
+        <p style="margin-top: 25px; color: #bbb; max-width: 600px; margin-left: auto; margin-right: auto;">
+            مرحباً! أنا الحسين، مهتم بمجال الاتصالات والتقنيات الحديثة. أسعى لدمج المعرفة الأكاديمية بالتطبيقات العملية في البرمجة والشبكات.
+        </p>
+    </section>
+
+    <section id="about">
+        <h2>عن الدراسة</h2>
+        <p>أدرس تخصص <strong>Tcom</strong> (هندسة الاتصالات)، حيث أتعمق في فهم كيفية نقل البيانات، أنظمة اللاسلكي، والبرمجة الموجهة للأنظمة التقنية.</p>
+    </section>
+
+    <section id="skills">
+        <h2>المهارات التقنية</h2>
+        <ul class="skills-list">
+            <li>Network Security</li>
+            <li>HTML5 / CSS3</li>
+            <li>Communication Systems</li>
+            <li>Technical Troubleshooting</li>
+            <li>Office Suite</li>
+        </ul>
+    </section>
+
+    <section id="contact" style="text-align: center;">
+        <h2>تواصل معي</h2>
+        <p>يسعدني تلقي استفساراتكم أو اقتراحاتكم للتعاون التقني.</p>
+        <a href="mailto:Hassain.mhed5050@gmail.com" class="contact-btn">إرسال بريد إلكتروني</a>
+        <span class="email-text">Hassain.mhed5050@gmail.com</span>
+    </section>
+
+</div>
+
+<footer>
+    &copy; 2024 ALHussein Mohammed <br>
+    Index: 202222012 | Major: Tcom <br>
+    Hassain.mhed5050@gmail.com
+</footer>
+
+</body>
+</html>
